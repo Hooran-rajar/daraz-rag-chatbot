@@ -1,0 +1,121 @@
+[
+    {
+        "id": "sellers_seller_onboarding_p1_c1",
+        "department": "sellers",
+        "source_file": "seller_onboarding.pdf",
+        "page": 1,
+        "text": "Seller Onboarding Guide Registration Requirements G A valid national ID or business registration document. G A bank account for receiving payments, registered under the seller's name or business name. G Basic business information: store name, contact details, and product categories to be sold. Onboarding Steps G Step 1: Create a Seller Center account and submit required documents. G Step 2: Documents are verified by the Daraz seller support team, typically within 2-3 business days. G Step 3: Once approved, the seller completes store setup: store name, logo, and shipping settings. G Step 4: Seller lists their first products, which go through a basic quality review before going live. Training & Support G New sellers get access to a Seller University with guides on listing optimization, pricing, and order management. G A dedicated seller support channel is available for onboarding questions during the first 30 days."
+    },
+    {
+        "id": "sellers_seller_policies_p1_c1",
+        "department": "sellers",
+        "source_file": "seller_policies.pdf",
+        "page": 1,
+        "text": "Seller Policies Listing Requirements G Sellers must provide accurate product titles, descriptions, images, and pricing that match the actual item shipped. G Counterfeit, prohibited, or restricted items (e.g. weapons, certain medications) may not be listed. Order Fulfillment Obligations G Sellers must confirm and pack orders within 24 hours of receiving them, and hand over to the courier within the agreed pickup window. G Repeated late fulfillment or cancellations may result in lower seller ratings or listing visibility. Returns & Refund Obligations for Sellers G Sellers must accept eligible returns per the platform's return policy and cannot impose stricter rules than Daraz's stated policy. G Sellers are responsible for return shipping costs when the return reason is their fault (wrong or damaged item). Performance Standards G Sellers are evaluated on order defect rate, late shipment rate, and cancellation rate; consistently poor performance can lead to account suspension."
+    },
+    {
+        "id": "refunds_refund_procedures_p1_c1",
+        "department": "refunds",
+        "source_file": "refund_procedures.pdf",
+        "page": 1,
+        "text": "Refund Procedures When a Refund Is Issued G After a returned item is received and inspected by the seller or warehouse and confirmed to meet return eligibility. G Immediately for orders that were never dispatched or were cancelled before shipping. G For failed deliveries where the customer already made an online payment. Refund Methods G Online payments (card, wallet) are refunded to the original payment method. G Cash on Delivery (COD) orders are refunded to the customer's Daraz Wallet or via bank transfer, since there is no original payment method to reverse. G Customers may sometimes be offered a choice between a wallet credit (faster) or original payment method refund (slower). Refund Process Steps G Step 1: Returned item arrives at the seller/warehouse and is logged. G Step 2: Quality check confirms the item matches the return reason. G Step 3: Refund is approved and initiated to the chosen refund method. G Step 4: Customer receives a confirmation notification with the refund refe"
+    },
+    {
+        "id": "refunds_refund_procedures_p1_c2",
+        "department": "refunds",
+        "source_file": "refund_procedures.pdf",
+        "page": 1,
+        "text": ". G Step 3: Refund is approved and initiated to the chosen refund method. G Step 4: Customer receives a confirmation notification with the refund reference number."
+    },
+    {
+        "id": "refunds_refund_timelines_p1_c1",
+        "department": "refunds",
+        "source_file": "refund_timelines.pdf",
+        "page": 1,
+        "text": "Refund Timelines Processing Time by Method G Daraz Wallet credit: usually within 24-48 hours after refund approval. G Credit/debit card refunds: 5-10 business days, depending on the issuing bank. G Bank transfer refunds: 3-7 business days after approval. What Affects Refund Speed G How quickly the returned item is received and inspected. G Bank processing times, which Daraz does not control once the refund is initiated on their end. G Incomplete customer bank details, which can delay bank transfer refunds until corrected. Checking Refund Status G Customers can check refund status under 'My Orders' > 'Returns & Refunds', which shows each stage with a timestamp. G If a refund is not received within the stated window, customers should contact Customer Support with the order ID and refund reference number."
+    },
+    {
+        "id": "customer_support_customer_support_guide_p1_c1",
+        "department": "customer_support",
+        "source_file": "customer_support_guide.pdf",
+        "page": 1,
+        "text": "Customer Support Guide Support Channels G In-app live chat, available 24/7 for order-related issues. G Phone support, available during business hours for urgent issues (payment disputes, undelivered high-value items). G Email support for non-urgent inquiries, with a response target of 24-48 hours. Complaint Handling Process G Step 1: Customer raises an issue with the order ID and description. G Step 2: Support agent reviews order history, delivery status, and any prior communication. G Step 3: Agent proposes a resolution — replacement, return, refund, or voucher compensation. G Step 4: If unresolved, the case is escalated to a senior support specialist within 24 hours. Escalation Guidelines G Cases involving safety issues, fraud, or repeated failed resolutions are escalated immediately to the Trust & Safety team. G Customers are kept informed of case status at every stage via app notification and email. Service Standards G First response time target: under 5 minutes for live chat, unde"
+    },
+    {
+        "id": "customer_support_customer_support_guide_p1_c2",
+        "department": "customer_support",
+        "source_file": "customer_support_guide.pdf",
+        "page": 1,
+        "text": "rmed of case status at every stage via app notification and email. Service Standards G First response time target: under 5 minutes for live chat, under 2 hours for phone queue. G Customer satisfaction is measured after each resolved case via a short feedback survey."
+    },
+    {
+        "id": "delivery_delivery_guidelines_p1_c1",
+        "department": "delivery",
+        "source_file": "delivery_guidelines.pdf",
+        "page": 1,
+        "text": "Delivery Guidelines Delivery Process G Once an order is confirmed, it is packed by the seller or Daraz warehouse and handed to a courier partner. G Customers receive tracking updates at each stage: Order Confirmed, Packed, Shipped, Out for Delivery, Delivered. G A delivery attempt includes a call or SMS to the customer; if unreachable, up to 2 more attempts are made before the order is returned to the seller. Delivery Locations G Standard delivery covers all major cities and most rural areas via courier partners. G Remote areas may have limited courier coverage, in which case delivery may take longer or require pickup from a designated point. Cash on Delivery (COD) G COD is available for most products, with a maximum order value limit that may vary by region. G Customers must have the exact or close amount ready, as couriers may not always carry large amounts of change. Failed Deliveries G If a package cannot be delivered after 3 attempts, it is returned to the seller and the customer"
+    },
+    {
+        "id": "delivery_delivery_guidelines_p1_c2",
+        "department": "delivery",
+        "source_file": "delivery_guidelines.pdf",
+        "page": 1,
+        "text": "s carry large amounts of change. Failed Deliveries G If a package cannot be delivered after 3 attempts, it is returned to the seller and the customer is notified. G Repeated failed deliveries on a customer's account may result in COD being disabled for future orders."
+    },
+    {
+        "id": "delivery_delivery_timelines_p1_c1",
+        "department": "delivery",
+        "source_file": "delivery_timelines.pdf",
+        "page": 1,
+        "text": "Delivery Timelines Standard Timelines G Major cities: 2-4 business days from order confirmation. G Other urban areas: 4-6 business days. G Remote or rural areas: 6-10 business days, depending on courier network coverage. Express Delivery G Available for select products and locations, with delivery in 24-48 hours for an additional fee shown at checkout. Factors That May Delay Delivery G Public holidays, severe weather, high-demand sale events (e.g. 11.11, 12.12), and incomplete or incorrect addresses. G Customs clearance delays for items shipped from international sellers. Tracking a Delivery G Customers can track real-time status from 'My Orders' > 'Track Order', which shows the current courier checkpoint. G If a delivery is delayed beyond the estimated window, customers can contact Customer Support for an update or compensation voucher where applicable."
+    },
+    {
+        "id": "payments_payment_methods_p1_c1",
+        "department": "payments",
+        "source_file": "payment_methods.pdf",
+        "page": 1,
+        "text": "Accepted Payment Methods Available Payment Options G Cash on Delivery (COD) — pay in cash when the order arrives, subject to an order value limit. G Credit and debit cards (Visa, Mastercard) via secure checkout. G Mobile wallets and bank transfer options, where available in the customer's region. G Daraz Wallet balance, which can be topped up or accumulated through refunds and cashback. Installment Plans G Select banks offer 0% installment plans on purchases above a minimum amount; eligibility is shown at checkout if the customer's card qualifies. Payment Security G All online payments are processed through PCI-DSS compliant payment gateways. G Customers are advised never to share OTPs (one-time passwords) with anyone, including people claiming to be Daraz support."
+    },
+    {
+        "id": "payments_payment_faqs_p1_c1",
+        "department": "payments",
+        "source_file": "payment_faqs.pdf",
+        "page": 1,
+        "text": "Payment FAQs Common Questions G Q: My payment was deducted but the order shows as failed. A: This is usually a temporary hold; it is auto-reversed within 5-7 business days if the order did not confirm. G Q: Can I change my payment method after placing an order? A: No, the payment method cannot be changed once an order is placed; the order must be cancelled and re-placed. G Q: Is it safe to save my card details? A: Saved cards are stored securely by the payment processor using encryption; Daraz does not store full card numbers. Failed Payment Troubleshooting G Check that the card has sufficient balance and online transactions are enabled. G Try an alternate payment method (wallet, COD if available) if the card payment repeatedly fails. G Contact your bank if the amount was deducted but the order was not confirmed after 7 business days. Promo Codes & Vouchers G Vouchers are applied at checkout and only valid for the stated date range, category, and minimum order value. G Only one voucher"
+    },
+    {
+        "id": "payments_payment_faqs_p1_c2",
+        "department": "payments",
+        "source_file": "payment_faqs.pdf",
+        "page": 1,
+        "text": "mo Codes & Vouchers G Vouchers are applied at checkout and only valid for the stated date range, category, and minimum order value. G Only one voucher can typically be applied per order, unless explicitly stated as 'stackable'."
+    },
+    {
+        "id": "returns_return_eligibility_p1_c1",
+        "department": "returns",
+        "source_file": "return_eligibility.pdf",
+        "page": 1,
+        "text": "Return Eligibility Guidelines Eligibility Checklist G The return request must be raised within the applicable return window for that product category. G The item must be in its original condition, with tags, labels, and packaging intact, unless the return reason is 'damaged' or 'wrong item'. G Proof of purchase (order ID) is required for every return; returns cannot be processed without it. Category-Specific Rules G Mobile phones and laptops: eligible for return only if the defect is confirmed by a technical inspection within the return window. G Beauty and personal care: only eligible if the seal is unbroken and the product is unused. G Furniture and large appliances: return requires the item to be repackaged in original packaging; pickup may take 3-5 extra days due to size. When a Return Is Rejected G If the item shows signs of use beyond inspection, missing parts, or does not match the reported issue, the return may be rejected and the item shipped back to the customer. G Customers"
+    },
+    {
+        "id": "returns_return_eligibility_p1_c2",
+        "department": "returns",
+        "source_file": "return_eligibility.pdf",
+        "page": 1,
+        "text": "nd inspection, missing parts, or does not match the reported issue, the return may be rejected and the item shipped back to the customer. G Customers are notified with a reason whenever a return is rejected, and may appeal through Customer Support."
+    },
+    {
+        "id": "returns_return_policy_p1_c1",
+        "department": "returns",
+        "source_file": "return_policy.pdf",
+        "page": 1,
+        "text": "Return Policy General Return Window G Most items purchased on Daraz can be returned within 7 days of delivery, unless a different window is stated on the product page. G Electronics and appliances have a 7-day return window for manufacturing defects only, not change-of-mind returns. G Fashion and apparel items have a 14-day return window, provided tags are still attached and the item is unworn. What Can Be Returned G Wrong item delivered (different from what was ordered). G Damaged or defective item on arrival. G Item significantly not as described on the product listing. G Change of mind, only for categories explicitly marked 'Free Returns' on the product page. What Cannot Be Returned G Perishable goods, personal care items that have been opened or used, and items marked 'Non-Returnable' on the listing. G Items returned without original packaging, accessories, or free gifts that came with the order. How to Start a Return G Go to 'My Orders', select the item, and click 'Return / Refund"
+    },
+    {
+        "id": "returns_return_policy_p1_c2",
+        "department": "returns",
+        "source_file": "return_policy.pdf",
+        "page": 1,
+        "text": "packaging, accessories, or free gifts that came with the order. How to Start a Return G Go to 'My Orders', select the item, and click 'Return / Refund'. G Choose a reason for the return and upload a photo if the item is damaged or wrong. G A courier will be scheduled to pick up the item, or you may be asked to drop it at a nearby collection point."
+    }
+]

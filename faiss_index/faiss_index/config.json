@@ -1,0 +1,10 @@
+{
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "chunk_size": 1000,
+    "chunk_overlap": 150,
+    "total_chunks": 17,
+    "total_documents": 11,
+    "index_type": "IndexFlatIP",
+    "normalized_embeddings": true
+}

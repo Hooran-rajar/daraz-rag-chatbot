@@ -1,0 +1,79 @@
+[
+    {
+        "source_file": "seller_onboarding.pdf",
+        "department": "sellers",
+        "relative_path": "sellers/seller_onboarding.pdf",
+        "total_pages": 1,
+        "total_chunks": 1
+    },
+    {
+        "source_file": "seller_policies.pdf",
+        "department": "sellers",
+        "relative_path": "sellers/seller_policies.pdf",
+        "total_pages": 1,
+        "total_chunks": 1
+    },
+    {
+        "source_file": "refund_procedures.pdf",
+        "department": "refunds",
+        "relative_path": "refunds/refund_procedures.pdf",
+        "total_pages": 1,
+        "total_chunks": 2
+    },
+    {
+        "source_file": "refund_timelines.pdf",
+        "department": "refunds",
+        "relative_path": "refunds/refund_timelines.pdf",
+        "total_pages": 1,
+        "total_chunks": 1
+    },
+    {
+        "source_file": "customer_support_guide.pdf",
+        "department": "customer_support",
+        "relative_path": "customer_support/customer_support_guide.pdf",
+        "total_pages": 1,
+        "total_chunks": 2
+    },
+    {
+        "source_file": "delivery_guidelines.pdf",
+        "department": "delivery",
+        "relative_path": "delivery/delivery_guidelines.pdf",
+        "total_pages": 1,
+        "total_chunks": 2
+    },
+    {
+        "source_file": "delivery_timelines.pdf",
+        "department": "delivery",
+        "relative_path": "delivery/delivery_timelines.pdf",
+        "total_pages": 1,
+        "total_chunks": 1
+    },
+    {
+        "source_file": "payment_methods.pdf",
+        "department": "payments",
+        "relative_path": "payments/payment_methods.pdf",
+        "total_pages": 1,
+        "total_chunks": 1
+    },
+    {
+        "source_file": "payment_faqs.pdf",
+        "department": "payments",
+        "relative_path": "payments/payment_faqs.pdf",
+        "total_pages": 1,
+        "total_chunks": 2
+    },
+    {
+        "source_file": "return_eligibility.pdf",
+        "department": "returns",
+        "relative_path": "returns/return_eligibility.pdf",
+        "total_pages": 1,
+        "total_chunks": 2
+    },
+    {
+        "source_file": "return_policy.pdf",
+        "department": "returns",
+        "relative_path": "returns/return_policy.pdf",
+        "total_pages": 1,
+        "total_chunks": 2
+    }
+]
