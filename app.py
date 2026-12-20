@@ -6,7 +6,11 @@ import streamlit as st
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # FAISS directory
-INDEX_DIR = os.path.join(BASE_DIR, "faiss_index")
+INDEX_DIR = os.path.join(
+    BASE_DIR,
+    "faiss_index",
+    "faiss_index"
+)
 
 # Required files
 INDEX_PATH = os.path.join(INDEX_DIR, "index.faiss")
